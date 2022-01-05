@@ -1,0 +1,1 @@
+I recommend writing all this code manually in VS Code.
